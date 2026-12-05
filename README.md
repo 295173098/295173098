@@ -1,6 +1,6 @@
 <!-- banner.svg & divider.svg are hand-made; wechat-qr.png is a square crop of the WeChat "add friend" card. profile/stats.svg & profile/top-langs.svg are regenerated daily by .github/workflows/main.yml -->
 
-<img alt="Jwu — Android &amp; embedded developer" width="100%" src="img/banner.svg">
+<img alt="Carl — Android &amp; embedded developer" width="100%" src="img/banner.svg">
 
 <div align="center">
 <picture>
@@ -11,7 +11,7 @@
 
 <br>
 
-<img align="right" alt="off duty" width="300" src="img/bg_main.webp"> 👋 Hey, I'm **Jwu** — I like the spot where Android meets the board.
+<img align="right" alt="off duty" width="300" src="img/bg_main.webp"> 👋 Hey, I'm **Carl** — I like the spot where Android meets the board.
 
 - 🔭 **Now** — an [air-gesture library](https://github.com/295173098/rk3588-air-gesture) for RK3588 (NPU · RKNN · MediaPipe)
 - 🧰 **Daily** — Kotlin · C/C++ · Python · Shell, on Linux + Git

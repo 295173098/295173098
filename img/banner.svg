@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Jwu: Android and embedded developer">
-  <title>Jwu: Android and embedded developer</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Carl: Android and embedded developer">
+  <title>Carl: Android and embedded developer</title>
   <defs>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#7dcfff"/>
@@ -56,7 +56,7 @@
   <text x="72" y="82" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, Menlo, monospace" font-size="18" font-weight="700" letter-spacing="2" fill="#7dcfff">// WHOAMI</text>
 
   <!-- name -->
-  <text x="68" y="182" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="104" font-weight="800" letter-spacing="-2" fill="#f3f6ff">Jwu<tspan dx="8" dy="-4" font-size="76" fill="url(#accent)">.</tspan></text>
+  <text x="68" y="182" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="104" font-weight="800" letter-spacing="-2" fill="#f3f6ff">Carl<tspan dx="8" dy="-4" font-size="76" fill="url(#accent)">.</tspan></text>
 
   <!-- role -->
   <text x="72" y="226" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="500" fill="#a9b1d6">Android &amp; embedded developer</text>
@@ -87,7 +87,7 @@
   <circle cx="764" cy="67" r="6" fill="#f7768e"/>
   <circle cx="788" cy="67" r="6" fill="#e0af68"/>
   <circle cx="812" cy="67" r="6" fill="#73daca"/>
-  <text x="932" y="72" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, Menlo, monospace" font-size="14" fill="#565f89" text-anchor="middle">jwu@rk3588: ~</text>
+  <text x="932" y="72" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, Menlo, monospace" font-size="14" fill="#565f89" text-anchor="middle">carl@rk3588: ~</text>
 
   <g font-family="'Cascadia Code', 'JetBrains Mono', Consolas, Menlo, monospace" font-size="19">
     <text x="760" y="124"><tspan fill="#73daca">$</tspan><tspan dx="10" fill="#c0caf5">uname -a</tspan></text>
