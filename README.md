@@ -1,9 +1,12 @@
-<!-- banner.svg & divider.svg are hand-made. profile/stats.svg & profile/top-langs.svg are regenerated daily by .github/workflows/main.yml -->
+<!-- banner.svg & divider.svg are hand-made; wechat-qr.png is a square crop of the WeChat "add friend" card. profile/stats.svg & profile/top-langs.svg are regenerated daily by .github/workflows/main.yml -->
 
 <img alt="Jwu — Android &amp; embedded developer" width="100%" src="img/banner.svg">
 
 <div align="center">
+<picture>
+<source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.herokuapp.com/?lines=%24%20console.log%28%22Hello%2C%20World%21%22%29%3B%3B%24%20echo%20%22Android%20%C2%B7%20Embedded%20%C2%B7%20RK3588%22%3B%3B%24%20it%20works%20on%20my%20machine%20%3A%29&font=JetBrains%20Mono&color=0969DA&size=22&duration=70&pause=2200&center=true&vCenter=true&width=640&height=42">
 <img alt="typing" src="https://readme-typing-svg.herokuapp.com/?lines=%24%20console.log%28%22Hello%2C%20World%21%22%29%3B%3B%24%20echo%20%22Android%20%C2%B7%20Embedded%20%C2%B7%20RK3588%22%3B%3B%24%20it%20works%20on%20my%20machine%20%3A%29&font=JetBrains%20Mono&color=7DCFFF&size=22&duration=70&pause=2200&center=true&vCenter=true&width=640&height=42">
+</picture>
 </div>
 
 <br>
@@ -13,7 +16,7 @@
 - 🔭 **Now** — an [air-gesture library](https://github.com/295173098/rk3588-air-gesture) for RK3588 (NPU · RKNN · MediaPipe)
 - 🧰 **Daily** — Kotlin · C/C++ · Python · Shell, on Linux + Git
 - 🐍 **Side quests** — Python re-builds of [CodexMicro](https://github.com/295173098/CodexMicro-GOUWUJI) & [MicroDuck](https://github.com/295173098/MicroDuck-GOUWUJI)
-- 😄 **Off duty** — evidence on the right →
+- 😄 **Off duty** — the GIF says it all
 
 <img alt="" width="100%" src="img/divider.svg">
 
@@ -44,6 +47,19 @@
 <h3 align="center">🧩 Contribution Calendar</h3>
 
 <img alt="3D contribution calendar" width="100%" src="profile-3d-contrib/profile-night-green.svg">
+
+<img alt="" width="100%" src="img/divider.svg">
+
+<h3 align="center">📬 Contact</h3>
+
+<img align="right" alt="WeChat QR code" width="220" src="img/wechat-qr.png">
+
+Want to talk RK3588, Android or anything geeky? Message me on:
+
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8613168631565?s=p)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/GOUWUJI)
+
+**WeChat** — scan the QR code.
 
 <img alt="" width="100%" src="img/divider.svg">
 
