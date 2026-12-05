@@ -52,14 +52,18 @@
 
 <h3 align="center">📬 Contact</h3>
 
-<img align="right" alt="WeChat QR code" width="220" src="img/wechat-qr.png">
+<div align="center">
 
 Want to talk RK3588, Android or anything geeky? Message me on:
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8613168631565?s=p)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/GOUWUJI)
 
-**WeChat** — scan the QR code.
+**WeChat** — scan the QR code
+
+<img alt="WeChat QR code" width="220" src="img/wechat-qr.png">
+
+</div>
 
 <img alt="" width="100%" src="img/divider.svg">
 
